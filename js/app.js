@@ -179,6 +179,11 @@ function plantillaInicio() {
     <section class="hero">
       <h1>Puertos míticos del Tour con Josue :D</h1>
       <p>Seis montañas que han escrito la historia de la carrera más dura del mundo.</p>
+      
+      <div class="autor-info">
+        <p><strong>Josue Jimenez</strong> · 25 años · 2º DAW</p>
+        <p>Me encantaria poder visitar todo el mundo</p>
+      </div>
     </section>
     <section class="grid" id="puertos">${tarjetas}</section>`;
 }
