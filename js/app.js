@@ -177,7 +177,7 @@ function plantillaInicio() {
 
   return `
     <section class="hero">
-      <h1>Puertos míticos del Tour</h1>
+      <h1>Puertos míticos del Tour con Josue :D</h1>
       <p>Seis montañas que han escrito la historia de la carrera más dura del mundo.</p>
     </section>
     <section class="grid" id="puertos">${tarjetas}</section>`;
